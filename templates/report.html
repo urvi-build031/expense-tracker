@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Monthly Report</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>Monthly Report</h1>
+  <nav><a href="/">Home</a> <a href="/add">Add</a> <a href="/report">Report</a></nav>
+
+  <table>
+    <tr><th>Month</th><th>Type</th><th>Total</th></tr>
+    {% for d in data %}
+    <tr><td>{{ d.month }}</td><td>{{ d.type }}</td><td>₹{{ d.total }}</td></tr>
+    {% endfor %}
+  </table>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>Expense Tracker</h1>
+  <nav><a href="/">Home</a> <a href="/add">Add</a> <a href="/report">Report</a></nav>
+
+  <div class="cards">
+    <div class="card green">Income<br>₹{{ income }}</div>
+    <div class="card red">Expense<br>₹{{ expense }}</div>
+    <div class="card blue">Balance<br>₹{{ balance }}</div>
+  </div>
+
+  <table>
+    <tr><th>Date</th><th>Type</th><th>Category</th><th>Amount</th><th>Note</th><th></th></tr>
+    {% for r in rows %}
+    <tr>
+      <td>{{ r.date }}</td>
+      <td>{{ r.type }}</td>
+      <td>{{ r.category }}</td>
+      <td>₹{{ r.amount }}</td>
+      <td>{{ r.note }}</td>
+      <td><a href="/delete/{{ r.id }}">Delete</a></td>
+    </tr>
+    {% endfor %}
+  </table>
+</body>
+</html>
