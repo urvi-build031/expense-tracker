@@ -79,15 +79,18 @@ Default categories: Food, Travel, Rent, Shopping, Salary, Other.
 
 ```
 .
+expense-tracker/
 ├── app.py              # Routes and database setup
 ├── schema.sql          # Table definitions
 ├── requirements.txt    # Dependencies
-├── templates/
-│   ├── index.html
-│   ├── add.html
-│   └── report.html
-├── expense.db          # Local data (ignored by Git)
-└── README.md
+├── README.md
+├── .gitignore
+├── static/
+│   └── style.css       # Page styling
+└── templates/
+    ├── index.html      # Transaction list and totals
+    ├── add.html        # Add transaction form
+    └── report.html     # Monthly report
 ```
 
 ## Limitations
