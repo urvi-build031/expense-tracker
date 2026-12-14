@@ -78,7 +78,6 @@ Default categories: Food, Travel, Rent, Shopping, Salary, Other.
 ## Project Structure
 
 ```
-.
 expense-tracker/
 ├── app.py              # Routes and database setup
 ├── schema.sql          # Table definitions
